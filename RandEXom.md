@@ -7,7 +7,7 @@ RandEXom basically a library to make randomization easier. There are so many way
 ***
 
 
-**Requirement**
+## Requirement
 
 To use this library, you need at least:
 .Net Framework 4.6.1
@@ -16,7 +16,7 @@ To use this library, you need at least:
 ***
 
 
-**How to use**
+## How to use
 
 Note: Every IDE has a different way to add .dll as a reference. 
 
@@ -29,7 +29,7 @@ If you use the visual studio on your project:
 
 ***
 
-**Structure**
+## Structure
 
 RandEXom library consists of several modules and classes
 
