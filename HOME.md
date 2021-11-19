@@ -1,4 +1,3 @@
-# RandEXom Wiki
 **What is RandEXom?**
 
 RandEXom basically a library to make randomization easier. There are so many ways you can do to do randomizing in programming, and RandEXom trying to archieve those methods in a single library, either by using an already made algorithm or a new algorithm, so we can do randomizing with whatever method we want.
