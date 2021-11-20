@@ -47,7 +47,7 @@ randomizing system using default .Net randomization (Subtractive generator)
 
 ***
 
-[RandEXom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#).[RandomLib](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#randomlib).NetRandom.NextInt
+[RandEXom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#).[RandomLib](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#randomlib).[NetRandom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#netrandom).NextInt
 ### NetRandom.NextInt
 
 **Declaration :**
