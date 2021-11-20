@@ -10,7 +10,7 @@ RandEXom categorized into three different modules
 ***
 
 
-# RandomLib 
+# [RandEXom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#).RandomLib 
 
 RandomLib is the core or first layer of the system in RandEXom. This library contains algorithms for randomizing numbers.
 
@@ -23,7 +23,7 @@ RandomLib is the core or first layer of the system in RandEXom. This library con
 ***
 
 
-## NetRandom
+## [RandEXom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#).[RandomLib](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#randomlib).NetRandom
 
 
 **Declaration :**
@@ -48,7 +48,7 @@ randomizing system using default .Net randomization (Subtractive generator)
 ***
 
 
-### NetRandom.NextInt
+### [RandEXom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#).[RandomLib](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#randomlib).NetRandom.NextInt
 
 **Declaration :**
 
