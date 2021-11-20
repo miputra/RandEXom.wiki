@@ -69,7 +69,6 @@ Randomize integer numbers using minimum and maximum values.
 ````markdown
 
 using RandEXom.RandomLib;
-using RandEXom.SeedLib;
 
 ...
    NetRandom rand = new NetRandom();
@@ -85,7 +84,6 @@ using RandEXom.SeedLib;
 ````markdown
 
 using RandEXom.RandomLib;
-using RandEXom.SeedLib;
 
 ...
    NetRandom rand = new NetRandom(1357281);
