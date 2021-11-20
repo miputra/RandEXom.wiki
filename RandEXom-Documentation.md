@@ -1,7 +1,24 @@
+RandEXom categorized into three different modules
+
+|  Library  |
+|:---------:|
+| [RandomLib](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#randomlib)|
+| [SeedLib](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#seedlib)   |
+| [Framework](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#framework) |
+
+
+***
+
+
 # RandomLib 
 
 RandomLib is the core or first layer of the system in RandEXom. This library contains algorithms for randomizing numbers.
 
+**RandomLib Class :**
+
+|  Class Name  |                               Module name                              |
+|:------------:|:----------------------------------------------------------------------:|
+| [NetRandom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#NetRandom)    | random system using default .Net randomization (substractivegenerator) |
 
 ***
 
@@ -96,7 +113,7 @@ using RandEXom.SeedLib;
 
 ````
 
-# SeedLib Summary
+# SeedLib
 
 Seedlib is used for you to personalize your own seed. Either it will have the same seed every time, or it will have a different seed each time you hit random.
 
@@ -106,7 +123,7 @@ Seedlib is used for you to personalize your own seed. Either it will have the sa
 | IterativeSeedR       | The seed will iterate over time and generate a new seed when you random next. The method of default iterative seed is using basic math operation |
 | IterativeSeedRCustom | You define how the seed generates over time when you hit random next yourself.                                                                    |
 
-# Framework Summary
+# Framework
 
 The framework is the second layer in RandEXom, and its job is to provide many ways to do randomization. 
 
