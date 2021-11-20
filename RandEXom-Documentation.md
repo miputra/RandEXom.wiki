@@ -64,7 +64,7 @@ NextInt(int min, int max)
 
 Randomize integer numbers using minimum and maximum values.
 
-**Example 1:**
+**Example:**
 
 ````markdown
 
@@ -79,37 +79,6 @@ using RandEXom.RandomLib;
 
 ````
 
-**Example 2 (using seed (long)):**
-
-````markdown
-
-using RandEXom.RandomLib;
-
-...
-   NetRandom rand = new NetRandom(1357281);
-   int x = rand.NextInt(0,100);
-   Console.WriteLine(x);
-   // the output will be the value between 0 and 100
-...
-
-````
-
-**Example 3 (using seed (SeedLib or ISeedR)):**
-
-````markdown
-
-using RandEXom.RandomLib;
-using RandEXom.SeedLib;
-
-...
-   SeedR seed = new Seed();
-   NetRandom rand = new NetRandom(seed);
-   int x = rand.NextInt(0,100);
-   Console.WriteLine(x);
-   // the output will be the value between 0 and 100
-...
-
-````
 
 # SeedLib
 
