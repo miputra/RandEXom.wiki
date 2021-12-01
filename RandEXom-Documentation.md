@@ -82,7 +82,7 @@ using RandEXom.RandomLib;
 
 # SeedLib
 
-[RandEXom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#).[SeedLib](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#SeedLib)
+[RandEXom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#).SeedLib
 
 Seedlib is used for you to personalize your own seed. Either it will have the same seed every time, or it will have a different seed each time you hit random.
 
