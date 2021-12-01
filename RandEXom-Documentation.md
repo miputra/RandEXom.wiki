@@ -94,6 +94,8 @@ Seedlib is used for you to personalize your own seed. Either it will have the sa
 
 # Framework
 
+[RandEXom](https://github.com/miputra/RandEXom/wiki/RandEXom-Documentation#).Framework
+
 The framework is the second layer in RandEXom, and its job is to provide many ways to do randomization. 
 
 |   Class Name  |                                                                                   Module name                                                                                  |
